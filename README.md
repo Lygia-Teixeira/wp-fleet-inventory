@@ -165,6 +165,10 @@ npm run check   # node --check em todos os arquivos
 - Bloqueio por IP da API é em memória (reinicia com o processo) e pensado para instância única.
 - `node:sqlite` ainda é marcado como experimental no Node 22 e emite um aviso na inicialização.
 
+## Contexto
+
+Versão de referência inspirada em problemas reais de um ambiente de produção que administro, reescrita do zero sem código, dados ou infraestrutura de clientes. Desenvolvida com assistência de IA. Arquitetura, decisões de segurança, testes e validação são de minha autoria.
+
 ## Licença
 
 [MIT](LICENSE) © 2026 Lygia Teixeira
